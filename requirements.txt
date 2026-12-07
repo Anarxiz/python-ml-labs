@@ -1,0 +1,8 @@
+numpy
+matplotlib
+Pillow
+scikit-learn
+scipy
+tensorflow
+keras>=3
+notebook
